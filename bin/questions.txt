@@ -1,0 +1,6 @@
+mc | What is the correct way to declare a variable in Java? | A. int x = 5 B. x int = 5 C. 5 = int x; D. declare int x = 5
+mc | Which data type is used to store decimal numbers? A. int B. double C. boolean D. char
+mc | What does System.out.println("Hello"); do? A. Takes input B. Prints text to the console C. Declares a variable D. Ends the program
+mc | Which loop is guaranteed to run at least once? A. for loop B. while loop C. do-while loop D. None
+mc | Which keyword is used to create a class? A. object B. class C. define D. new
+mc | Which keyword is used to create an object? A. class B. this C. new D. void
